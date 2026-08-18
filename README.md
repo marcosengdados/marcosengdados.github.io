@@ -1,7 +1,7 @@
 # 🌿 marcosengdados.github.io
 
 > Portfólio profissional de **Marcos Vinicius Lima** — Engenheiro Ambiental & Data Analyst  
-> 🔗 **[marcosengdados.github.io](https://marcosengdados.github.io)**
+> 🔗 **[Portfólio](https://marcosengdados.github.io)**
 
 ---
 
@@ -17,9 +17,9 @@ Engenheiro Ambiental (IFBA, 2025) com especialização em automação de process
 |---|---|---|
 | [🕷️ Web Scraping Licenciamentos](https://github.com/marcosengdados/Web.Scraping) | Automação de monitoramento de processos em portais ambientais (SEI/IBAMA) | Python · Selenium · ETL |
 | [💧 Autodepuração Hídrica](https://github.com/marcosengdados/Projeto-autodepura-o-hidrica) | Modelagem de qualidade da água em corpos receptores | Python · Pandas · CONAMA 357 |
-| [🌊 Disponibilidade Hídrica](https://github.com/marcosengdados/disponibilidade-hidrica-corpo-receptor) | Análise de capacidade de suporte para lançamento de efluentes | Python · Recursos Hídricos |
+| [🌊 Dashboard de Gestão da Qualidade](https://github.com/marcosengdados/Dashboard_SGQualidade.git) | estudo de caso no curso de Gestão da Qualidade | Python · ISO 9001 · Power BI ·  DAX |
 | [🏥 PGRSS](https://github.com/marcosengdados/Plano-gestao-residuos-saude) | Plano de Gerenciamento de Resíduos de Serviços de Saúde | ABNT · ANVISA · Compliance |
-| [📈 Magic Formula B3](https://github.com/marcosengdados/investimento-magic-formula) | Ranqueamento de ações via web scraping no Fundamentus | Python · Selenium · Pandas |
+| [📈 Dashboard Autuações IBAMA](https://github.com/marcosengdados/Dashboard_licenciamento_IBAMA_25.git) | Painel de inteligência ambiental construído sobre os dados públicos do IBAMA | Python · Power BI · Excell |
 | [🗺️ Mapas Demonstrativos](https://github.com/marcosengdados/mapas_demonstrativos) | Mapas temáticos de licenciamento ambiental com QGIS | QGIS · GeoJSON · AutoCAD |
 
 ---
@@ -68,10 +68,10 @@ python -m http.server 8000
 
 | Canal | Link |
 |---|---|
-| ✉️ E-mail | [marcos.engdados@gmail.com](mailto:marcos.engdados@gmail.com) |
-| 💼 LinkedIn | [linkedin.com/in/marcosdados](https://linkedin.com/in/marcosdados) |
+| ✉️ E-mail | [eng.limamarcos@gmail.com](mailto:eng.limamarcos@gmail.com) |
+| 💼 LinkedIn | [linkedin.com/in/marcosamb](https://linkedin.com/in/marcosamb) |
 | 🐙 GitHub | [github.com/marcosengdados](https://github.com/marcosengdados) |
-| 💬 WhatsApp | [wa.me/5577981620717](https://wa.me/5577981620717) |
+| 💬 WhatsApp | [wa.me/5511947285673](https://wa.me/5511947285673) |
 
 ---
 

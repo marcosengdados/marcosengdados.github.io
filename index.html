@@ -33,7 +33,7 @@ body{font-family:'DM Mono',monospace;background:var(--g0);color:var(--text);over
 #back-top:hover{background:rgba(34,201,122,.28);}
 
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3.5rem;}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3.5rem;background:rgba(4,16,11,.65);backdrop-filter:blur(10px);}
 nav::after{content:'';position:absolute;bottom:0;left:3.5rem;right:3.5rem;height:1px;background:var(--border);}
 .nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:var(--verde);}
 .nav-links{display:flex;gap:2rem;list-style:none;}
@@ -49,7 +49,7 @@ nav::after{content:'';position:absolute;bottom:0;left:3.5rem;right:3.5rem;height
 .ey-text{font-size:.63rem;letter-spacing:.18em;text-transform:uppercase;color:var(--verde);}
 .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(3rem,7vw,6.2rem);line-height:.93;letter-spacing:-.04em;color:#f0faf5;margin-bottom:2rem;}
 .hero h1 em{font-family:'Instrument Serif',serif;font-style:italic;color:var(--verde);font-weight:400;}
-.hero-sub{font-size:.8rem;color:var(--muted);line-height:1.9;max-width:460px;margin-bottom:2.5rem;}
+.hero-sub{font-size:.8rem;color:var(--muted);line-height:1.9;max-width:480px;margin-bottom:2.5rem;}
 .hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;}
 .btn-p{background:var(--verde);color:#04100b;padding:.75rem 1.8rem;border-radius:.5rem;text-decoration:none;font-weight:700;font-size:.78rem;letter-spacing:.06em;transition:all .2s;font-family:'Syne',sans-serif;}
 .btn-p:hover{background:#1aac68;transform:translateY(-2px);}
@@ -89,7 +89,7 @@ section{padding:8rem 3.5rem;position:relative;z-index:1;}
 .sobre-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
 .sobre-lead{font-family:'Instrument Serif',serif;font-size:1.35rem;line-height:1.6;color:#c8edd8;margin-bottom:1.4rem;font-style:italic;}
 .sobre-body{font-size:.79rem;color:var(--muted);line-height:2;margin-bottom:.9rem;}
-.sobre-loc{display:flex;align-items:center;gap:.5rem;font-size:.7rem;color:var(--verde);margin-top:1.4rem;}
+.sobre-loc{display:flex;align-items:center;gap:.5rem;font-size:.7rem;color:var(--verde);margin-top:1.4rem;flex-wrap:wrap;}
 .sobre-cards{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;}
 .sc{background:rgba(34,201,122,.04);border:1px solid var(--border);border-radius:12px;padding:1.3rem;transition:all .3s;}
 .sc:hover{background:rgba(34,201,122,.09);border-color:rgba(34,201,122,.4);transform:translateY(-4px);}
@@ -143,9 +143,9 @@ section{padding:8rem 3.5rem;position:relative;z-index:1;}
 
 /* EXPERIÊNCIA */
 #experiencia{background:var(--g0);}
-.exp-grid{display:grid;grid-template-columns:175px 1fr;gap:0;}
+.exp-grid{display:grid;grid-template-columns:195px 1fr;gap:0;}
 .exp-years{display:flex;flex-direction:column;border-right:1px solid var(--border);padding-right:2rem;}
-.eyb{font-family:'Syne',sans-serif;font-size:.86rem;font-weight:700;color:var(--muted);padding:1.3rem 0;cursor:pointer;border:none;background:none;text-align:right;transition:color .2s;position:relative;}
+.eyb{font-family:'Syne',sans-serif;font-size:.82rem;font-weight:700;color:var(--muted);padding:1.1rem 0;cursor:pointer;border:none;background:none;text-align:right;transition:color .2s;position:relative;}
 .eyb::after{content:'';position:absolute;right:-1px;top:50%;transform:translateY(-50%);width:0;height:0;border-radius:50%;background:var(--verde);transition:all .3s;}
 .eyb.active{color:var(--verde);}
 .eyb.active::after{width:8px;height:8px;right:-4px;}
@@ -189,7 +189,7 @@ section{padding:8rem 3.5rem;position:relative;z-index:1;}
 #contato{background:var(--g0);border-top:1px solid var(--border);text-align:center;}
 .contato-mega{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2.2rem,5.5vw,5rem);letter-spacing:-.04em;color:#f0faf5;line-height:1;margin-bottom:.8rem;}
 .contato-mega em{font-family:'Instrument Serif',serif;font-style:italic;color:var(--verde);font-weight:400;}
-.contato-sub{color:var(--muted);font-size:.78rem;margin-bottom:2.5rem;max-width:460px;margin-left:auto;margin-right:auto;line-height:1.8;}
+.contato-sub{color:var(--muted);font-size:.78rem;margin-bottom:2.5rem;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.8;}
 .contato-links{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-bottom:5rem;}
 .cl{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.03);border:1px solid var(--border);color:var(--muted);text-decoration:none;padding:.75rem 1.3rem;border-radius:.55rem;font-size:.72rem;letter-spacing:.05em;transition:all .25s;}
 .cl:hover{background:rgba(34,201,122,.08);color:var(--verde);border-color:rgba(34,201,122,.4);transform:translateY(-3px);}
@@ -238,6 +238,7 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
     <li><a href="#projetos">Projetos</a></li>
     <li><a href="#mapas">Mapas QGIS</a></li>
     <li><a href="#experiencia">Experiência</a></li>
+    <li><a href="#certificacoes">Certificações</a></li>
     <li><a href="#contato">Contato</a></li>
   </ul>
 </nav>
@@ -270,12 +271,12 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
         <div class="kpi-lbl">Mapas QGIS</div>
       </div>
       <div class="kpi">
-        <div class="kpi-row"><span class="kpi-num" data-target="5">5</span><span class="kpi-sfx">+</span></div>
+        <div class="kpi-row"><span class="kpi-num" data-target="6">6</span><span class="kpi-sfx">+</span></div>
         <div class="kpi-lbl">Automações Python</div>
       </div>
       <div class="kpi">
         <div class="kpi-row"><span class="kpi-num" data-target="3">3</span></div>
-        <div class="kpi-lbl">Empreendimentos</div>
+        <div class="kpi-lbl">SP · ABC · RMSP</div>
       </div>
       <div class="kpi">
         <div class="kpi-row"><span class="kpi-num" data-target="35">35</span><span class="kpi-sfx">+</span></div>
@@ -293,15 +294,15 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
       <div class="sec-label">Sobre mim</div>
       <h2 class="sec-title">Engenharia<br>& <em>dados</em><br>em campo.</h2>
       <p class="sobre-lead">"Não apenas analiso dados — construo pipelines que transformam informações brutas de campo em decisões ambientais com impacto real."</p>
-      <p class="sobre-body">Engenheiro Ambiental formado pelo IFBA (2025), atualmente na Prover Engenharia como Engenheiro Ambiental Jr, com foco em licenciamento de mineração, indústria, postos de combustível e obras (LP, LI, LO), além de gestão e emissão de MTRs e CDFs. Antes, passou pela Ecocriar Engenharia, onde desenvolveu 5 ferramentas Python para rastreamento automático de processos de licenciamento ambiental no SEI.</p>
-      <p class="sobre-body">Formação complementar em Análise de Dados (EBAC), ESG e GHG Protocol (CONEAS), e especialização em geoprocessamento com QGIS e modelagem hidrológica com HEC-RAS e HEC-HMS.</p>
-      <div class="sobre-loc">📍 São Paulo – SP &nbsp;|&nbsp; Presencial, Híbrido ou Remoto &nbsp;|&nbsp; CNH B &nbsp;|&nbsp; CREA-SP 5071911196 (Ativo)</div>
+      <p class="sobre-body">Engenheiro Ambiental formado pelo IFBA (2025), com atuação em consultoria ambiental na Grande São Paulo (Capital, ABC e Região Metropolitana), envolvendo licenciamento (LP, LI, LO, CADRI), análise de condicionantes, Gerenciamento de Áreas Contaminadas (GAC), vistorias técnicas em campo, gestão de resíduos (MTR, CDF, DMR, PGRS) e operações industriais (como plantas de pirólise e coprocessamento).</p>
+      <p class="sobre-body">Possui base sólida em análise de dados e automação com Python (Pandas, Playwright, Selenium), Power BI e SQL, além de geoprocessamento no QGIS, modelagem hidrológica (HEC-RAS, HEC-HMS e Streeter-Phelps) e pesquisa aplicada em agregados reciclados (brita reciclada / método ACI / ENATs Brasil).</p>
+      <div class="sobre-loc">📍 Vila Anastácio / São Paulo – SP &nbsp;|&nbsp; CNH B &nbsp;|&nbsp; CREA-SP 5071911196 (Ativo)</div>
     </div>
     <div class="sobre-cards reveal">
-      <div class="sc"><div class="sc-ico">🗺️</div><div class="sc-title">Geoprocessamento</div><div class="sc-desc">+10 mapas temáticos QGIS para licenciamento: zoneamento, áreas de influência, enquadramento hidrológico.</div></div>
-      <div class="sc"><div class="sc-ico">🐍</div><div class="sc-title">Automação Python</div><div class="sc-desc">5 ferramentas de web scraping + alertas automáticos para rastreamento de processos no SEI e IBAMA.</div></div>
-      <div class="sc"><div class="sc-ico">📊</div><div class="sc-title">BI & Dashboards</div><div class="sc-desc">Power BI, Tableau e Looker Studio para KPIs ambientais e operacionais com dados reais de campo.</div></div>
-      <div class="sc"><div class="sc-ico">⚗️</div><div class="sc-title">Modelagem Hídrica</div><div class="sc-desc">HEC-RAS, HEC-HMS e Streeter-Phelps para disponibilidade hídrica e autodepuração (CONAMA 357/2005).</div></div>
+      <div class="sc"><div class="sc-ico">🗺️</div><div class="sc-title">Geoprocessamento &amp; GAC</div><div class="sc-desc">+10 mapas temáticos em QGIS para licenciamento, zoneamento, áreas de influência e apoio a GAC.</div></div>
+      <div class="sc"><div class="sc-ico">🐍</div><div class="sc-title">Automação &amp; Web Scraping</div><div class="sc-desc">Pipelines em Python (Playwright/Selenium) para monitoramento de licenças, SEI, CETESB e rastreabilidade documental.</div></div>
+      <div class="sc"><div class="sc-ico">📊</div><div class="sc-title">BI &amp; Indicadores</div><div class="sc-desc">Power BI, SQL e Looker Studio para acompanhamento de condicionantes, resíduos e KPIs ambientais.</div></div>
+      <div class="sc"><div class="sc-ico">⚗️</div><div class="sc-title">Modelagem &amp; Economia Circular</div><div class="sc-desc">HEC-RAS, HEC-HMS, Streeter-Phelps e P&amp;D de agregados reciclados (brita reciclada / método ACI).</div></div>
     </div>
   </div>
 </section>
@@ -310,26 +311,26 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
 <section id="habilidades">
   <div class="reveal">
     <div class="sec-label">Competências</div>
-    <h2 class="sec-title">Stack técnico &<br><em>especialidades.</em></h2>
+    <h2 class="sec-title">Stack técnico &amp;<br><em>especialidades.</em></h2>
   </div>
   <div class="skills-layout">
     <div class="reveal">
-      <p style="font-size:.79rem;color:var(--muted);line-height:2;margin-bottom:2rem;">Combinação única de formação em engenharia ambiental com ferramentas modernas de dados, automação e geoprocessamento.</p>
+      <p style="font-size:.79rem;color:var(--muted);line-height:2;margin-bottom:2rem;">Combinação de engenharia ambiental e sanitária com automação de dados, geoprocessamento e conformidade regulatória.</p>
       <div style="margin-bottom:1.4rem;">
-        <div class="sec-label" style="margin-bottom:.7rem;">Dados & Automação</div>
-        <div class="stags"><span class="stag">Python</span><span class="stag">Pandas</span><span class="stag">NumPy</span><span class="stag">Selenium</span><span class="stag">Web Scraping</span><span class="stag">SQL</span><span class="stag">PySpark</span><span class="stag">AWS S3</span></div>
+        <div class="sec-label" style="margin-bottom:.7rem;">Dados &amp; Automação</div>
+        <div class="stags"><span class="stag">Python</span><span class="stag">Pandas</span><span class="stag">NumPy</span><span class="stag">Playwright</span><span class="stag">Selenium</span><span class="stag">Web Scraping</span><span class="stag">SQL</span><span class="stag">PySpark</span><span class="stag">AWS S3</span></div>
       </div>
       <div style="margin-bottom:1.4rem;">
-        <div class="sec-label" style="margin-bottom:.7rem;">BI & Visualização</div>
+        <div class="sec-label" style="margin-bottom:.7rem;">BI &amp; Visualização</div>
         <div class="stags"><span class="stag">Power BI</span><span class="stag">DAX</span><span class="stag">Tableau</span><span class="stag">Looker Studio</span><span class="stag">Excel Avançado</span><span class="stag">ClickUp</span></div>
       </div>
       <div style="margin-bottom:1.4rem;">
-        <div class="sec-label" style="margin-bottom:.7rem;">Geoprocessamento & Engenharia</div>
-        <div class="stags"><span class="stag">QGIS</span><span class="stag">AutoCAD</span><span class="stag">HEC-RAS</span><span class="stag">HEC-HMS</span><span class="stag">Streeter-Phelps</span><span class="stag">GeoJSON</span></div>
+        <div class="sec-label" style="margin-bottom:.7rem;">Geoprocessamento &amp; Engenharia</div>
+        <div class="stags"><span class="stag">QGIS</span><span class="stag">AutoCAD</span><span class="stag">HEC-RAS</span><span class="stag">HEC-HMS</span><span class="stag">Streeter-Phelps</span><span class="stag">GeoJSON</span><span class="stag">Método ACI</span></div>
       </div>
       <div>
-        <div class="sec-label" style="margin-bottom:.7rem;">Normas & Legislação</div>
-        <div class="stags"><span class="stag">PGRSS</span><span class="stag">PGRCC</span><span class="stag">LP/LI/LO</span><span class="stag">MTR/CDF</span><span class="stag">CONAMA 357</span><span class="stag">IBAMA/SEI</span><span class="stag">PNRS</span><span class="stag">ISO 14001</span><span class="stag">ISO 9001</span><span class="stag">GHG Protocol</span><span class="stag">ESG</span></div>
+        <div class="sec-label" style="margin-bottom:.7rem;">Normas &amp; Legislação</div>
+        <div class="stags"><span class="stag">GAC</span><span class="stag">PGRS</span><span class="stag">PGRSS</span><span class="stag">PGRCC</span><span class="stag">LP/LI/LO</span><span class="stag">CADRI</span><span class="stag">MTR/CDF/DMR</span><span class="stag">CONAMA 357</span><span class="stag">IBAMA/SEI/CETESB</span><span class="stag">PNRS</span><span class="stag">ISO 14001</span><span class="stag">ISO 9001</span><span class="stag">GHG Protocol</span><span class="stag">ESG</span></div>
       </div>
     </div>
     <div class="skills-rings reveal">
@@ -343,16 +344,16 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
       <div class="ring-wrap">
         <svg class="ring-svg" width="96" height="96" viewBox="0 0 96 96">
           <circle class="ring-track" cx="48" cy="48" r="38"/>
-          <circle class="ring-fill" cx="48" cy="48" r="38" stroke="var(--azul)" data-pct="85"/>
+          <circle class="ring-fill" cx="48" cy="48" r="38" stroke="var(--azul)" data-pct="86"/>
         </svg>
-        <div class="ring-label"><div class="ring-pct" style="color:var(--azul)">85%</div><div class="ring-name">Python</div></div>
+        <div class="ring-label"><div class="ring-pct" style="color:var(--azul)">86%</div><div class="ring-name">Python</div></div>
       </div>
       <div class="ring-wrap">
         <svg class="ring-svg" width="96" height="96" viewBox="0 0 96 96">
           <circle class="ring-track" cx="48" cy="48" r="38"/>
-          <circle class="ring-fill" cx="48" cy="48" r="38" stroke="var(--amber)" data-pct="82"/>
+          <circle class="ring-fill" cx="48" cy="48" r="38" stroke="var(--amber)" data-pct="84"/>
         </svg>
-        <div class="ring-label"><div class="ring-pct" style="color:var(--amber)">82%</div><div class="ring-name">Power BI</div></div>
+        <div class="ring-label"><div class="ring-pct" style="color:var(--amber)">84%</div><div class="ring-name">Power BI</div></div>
       </div>
       <div class="ring-wrap">
         <svg class="ring-svg" width="96" height="96" viewBox="0 0 96 96">
@@ -382,22 +383,22 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
 <!-- PROJETOS -->
 <section id="projetos">
   <div class="reveal">
-    <div class="sec-label">Portfólio — Dados & Automação</div>
+    <div class="sec-label">Portfólio — Dados, Automação &amp; Engenharia</div>
     <h2 class="sec-title">Projetos em<br><em>destaque.</em></h2>
   </div>
   <div class="proj-grid reveal">
 
     <div class="proj-card">
-      <div class="proj-banner pb-g">🕷️</div>
+      <div class="proj-banner pb-g">🏭</div>
       <div class="proj-body">
-        <div class="proj-tipo">Python · Automação · Licenciamento</div>
-        <div class="proj-titulo">Monitoramento Automatizado de Licenciamentos</div>
-        <div class="proj-desc">Script Python + Selenium que lê planilha de links, acessa portais ambientais automaticamente e organiza os dados em estrutura tabulada — eliminando monitoramento manual.</div>
-        <div class="proj-impact">→ Pipeline de coleta escalável substituindo pesquisa manual</div>
-        <div class="ptechs"><span class="pt">Python</span><span class="pt">Selenium</span><span class="pt">Web Scraping</span><span class="pt">ETL</span><span class="pt">SEI/IBAMA</span></div>
+        <div class="proj-tipo">Web Scraping · Power BI · Licenciamento CETESB</div>
+        <div class="proj-titulo">Licenciamento CETESB — Web Scraping &amp; BI</div>
+        <div class="proj-desc">Pipeline de coleta automatizada de processos de licenciamento CETESB com template Power BI (.pbit), relatório executivo, console HTML interativo e scoring de leads.</div>
+        <div class="proj-impact">→ Inteligência regulatória e visualização de processos em BI</div>
+        <div class="ptechs"><span class="pt">Python</span><span class="pt">Web Scraping</span><span class="pt">Power BI</span><span class="pt">CETESB</span></div>
         <div class="plinks">
-          <a href="https://github.com/marcosengdados/Web.Scraping" class="pl pl-gh" target="_blank">🐙 GitHub</a>
-          <a href="https://github.com/marcosengdados/Web.Scraping" class="pl pl-view" target="_blank">👁 Ver projeto</a>
+          <a href="https://github.com/marcosengdados/licenciamentoCETESB-webscrapling" class="pl pl-gh" target="_blank" rel="noopener">🐙 GitHub</a>
+          <a href="https://github.com/marcosengdados/licenciamentoCETESB-webscrapling" class="pl pl-view" target="_blank" rel="noopener">👁 Ver projeto</a>
         </div>
       </div>
     </div>
@@ -411,8 +412,8 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
         <div class="proj-impact">→ Ferramenta analítica para laudos e estudos de impacto ambiental</div>
         <div class="ptechs"><span class="pt">Python</span><span class="pt">Pandas</span><span class="pt">Streeter-Phelps</span><span class="pt">CONAMA 357</span></div>
         <div class="plinks">
-          <a href="https://github.com/marcosengdados/Projeto-autodepura-o-hidrica" class="pl pl-gh" target="_blank">🐙 GitHub</a>
-          <a href="https://github.com/marcosengdados/Projeto-autodepura-o-hidrica" class="pl pl-view" target="_blank">👁 Ver projeto</a>
+          <a href="https://github.com/marcosengdados/Projeto-autodepura-o-hidrica" class="pl pl-gh" target="_blank" rel="noopener">🐙 GitHub</a>
+          <a href="https://github.com/marcosengdados/Projeto-autodepura-o-hidrica" class="pl pl-view" target="_blank" rel="noopener">👁 Ver projeto</a>
         </div>
       </div>
     </div>
@@ -422,12 +423,12 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
       <div class="proj-body">
         <div class="proj-tipo">Power BI · DAX · Gestão da Qualidade</div>
         <div class="proj-titulo">Dashboard de Gestão da Qualidade</div>
-        <div class="proj-desc">Estudo de caso do curso de Gestão da Qualidade: painel com indicadores de conformidade e desempenho estruturado sobre os princípios da ISO 9001.</div>
+        <div class="proj-desc">Painel com indicadores de conformidade e desempenho estruturado sobre os princípios da ISO 9001, apoiando leitura gerencial de indicadores operacionais.</div>
         <div class="proj-impact">→ Painel de indicadores para leitura rápida de conformidade e desempenho</div>
         <div class="ptechs"><span class="pt">Python</span><span class="pt">Power BI</span><span class="pt">DAX</span><span class="pt">ISO 9001</span></div>
         <div class="plinks">
-          <a href="https://github.com/marcosengdados/Dashboard_SGQualidade" class="pl pl-gh" target="_blank">🐙 GitHub</a>
-          <a href="https://github.com/marcosengdados/Dashboard_SGQualidade" class="pl pl-view" target="_blank">👁 Ver projeto</a>
+          <a href="https://github.com/marcosengdados/Dashboard_SGQualidade" class="pl pl-gh" target="_blank" rel="noopener">🐙 GitHub</a>
+          <a href="https://github.com/marcosengdados/Dashboard_SGQualidade" class="pl pl-view" target="_blank" rel="noopener">👁 Ver projeto</a>
         </div>
       </div>
     </div>
@@ -437,12 +438,12 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
       <div class="proj-body">
         <div class="proj-tipo">Gestão de Resíduos · PGRSS · Compliance</div>
         <div class="proj-titulo">PGRSS — Plano de Gestão de Resíduos de Saúde</div>
-        <div class="proj-desc">Estruturação completa de PGRSS com segregação, acondicionamento, armazenamento, coleta, transporte e destinação conforme ABNT/ANVISA.</div>
-        <div class="proj-impact">→ Plano documentado para suporte à obtenção de alvarás sanitários</div>
+        <div class="proj-desc">Estruturação completa de PGRSS com segregação, acondicionamento, armazenamento, coleta, transporte e destinação conforme ABNT/ANVISA e biossegurança.</div>
+        <div class="proj-impact">→ Plano documentado para suporte à regularização e conformidade</div>
         <div class="ptechs"><span class="pt">PGRSS</span><span class="pt">ANVISA</span><span class="pt">ABNT</span><span class="pt">Resíduos Perigosos</span></div>
         <div class="plinks">
-          <a href="https://github.com/marcosengdados/Plano-gestao-residuos-saude" class="pl pl-gh" target="_blank">🐙 GitHub</a>
-          <a href="https://github.com/marcosengdados/Plano-gestao-residuos-saude" class="pl pl-view" target="_blank">👁 Ver projeto</a>
+          <a href="https://github.com/marcosengdados/Plano-gestao-residuos-saude" class="pl pl-gh" target="_blank" rel="noopener">🐙 GitHub</a>
+          <a href="https://github.com/marcosengdados/Plano-gestao-residuos-saude" class="pl pl-view" target="_blank" rel="noopener">👁 Ver projeto</a>
         </div>
       </div>
     </div>
@@ -452,27 +453,27 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
       <div class="proj-body">
         <div class="proj-tipo">Power BI · Excel · Inteligência Ambiental</div>
         <div class="proj-titulo">Dashboard de Autuações IBAMA</div>
-        <div class="proj-desc">Painel de inteligência ambiental construído sobre os dados públicos de autuações do IBAMA, organizando registros de fiscalização para leitura e análise territorial.</div>
-        <div class="proj-impact">→ Painel público transformado em inteligência ambiental acionável</div>
-        <div class="ptechs"><span class="pt">Python</span><span class="pt">Power BI</span><span class="pt">Excel</span><span class="pt">IBAMA</span></div>
+        <div class="proj-desc">Painel de inteligência ambiental para análise de infrações, distribuição espacial/setorial e tendências de fiscalização a partir de bases públicas abertas.</div>
+        <div class="proj-impact">→ Visão analítica de passivos e riscos de fiscalização ambiental</div>
+        <div class="ptechs"><span class="pt">Power BI</span><span class="pt">Excel</span><span class="pt">Dados Públicos</span><span class="pt">IBAMA</span></div>
         <div class="plinks">
-          <a href="https://github.com/marcosengdados/Dashboard_licenciamento_IBAMA_25" class="pl pl-gh" target="_blank">🐙 GitHub</a>
-          <a href="https://github.com/marcosengdados/Dashboard_licenciamento_IBAMA_25" class="pl pl-view" target="_blank">👁 Ver projeto</a>
+          <a href="https://github.com/marcosengdados" class="pl pl-gh" target="_blank" rel="noopener">🐙 GitHub</a>
+          <a href="https://github.com/marcosengdados" class="pl pl-view" target="_blank" rel="noopener">👁 Ver projeto</a>
         </div>
       </div>
     </div>
 
     <div class="proj-card">
-      <div class="proj-banner pb-w">🗺️</div>
+      <div class="proj-banner pb-w">🧱</div>
       <div class="proj-body">
-        <div class="proj-tipo">QGIS · GeoJSON · AutoCAD</div>
-        <div class="proj-titulo">Mapas Demonstrativos de Licenciamento</div>
-        <div class="proj-desc">Coleção de mapas temáticos de licenciamento ambiental: localização, zoneamento, enquadramento hidrológico e áreas de influência direta e indireta.</div>
-        <div class="proj-impact">→ Cartografia técnica pronta para peças de licenciamento</div>
-        <div class="ptechs"><span class="pt">QGIS</span><span class="pt">GeoJSON</span><span class="pt">AutoCAD</span><span class="pt">LP/LI/LO</span></div>
+        <div class="proj-tipo">P&amp;D · Economia Circular · Método ACI</div>
+        <div class="proj-titulo">Brita Reciclada em Concreto &amp; ENATs</div>
+        <div class="proj-desc">Estudo de 18 meses até o TCC avaliando brita reciclada em concreto não estrutural (método ACI), análise de mercado e aplicação comunitária registrada em ENATs Brasil.</div>
+        <div class="proj-impact">→ Reaproveitamento de RCD com validação técnica e registro nacional</div>
+        <div class="ptechs"><span class="pt">Brita Reciclada</span><span class="pt">Método ACI</span><span class="pt">RCD</span><span class="pt">ENATs Brasil</span></div>
         <div class="plinks">
-          <a href="https://github.com/marcosengdados/mapas_demonstrativos" class="pl pl-gh" target="_blank">🐙 GitHub</a>
-          <a href="https://github.com/marcosengdados/mapas_demonstrativos" class="pl pl-view" target="_blank">👁 Ver projeto</a>
+          <a href="https://marcosengdados.github.io" class="pl pl-gh" target="_blank" rel="noopener">🌐 Portfólio</a>
+          <a href="#contato" class="pl pl-view">📄 Detalhes</a>
         </div>
       </div>
     </div>
@@ -483,39 +484,37 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
 <!-- MAPAS QGIS -->
 <section id="mapas">
   <div class="reveal">
-    <div class="sec-label">Geoprocessamento</div>
-    <h2 class="sec-title">Mapas QGIS &<br><em>análise espacial.</em></h2>
+    <div class="sec-label">Geoprocessamento &amp; Cartografia</div>
+    <h2 class="sec-title">Mapas &amp; análises<br><em>em QGIS.</em></h2>
   </div>
   <div class="mapas-grid reveal">
     <div class="mapa-card">
-      <div class="mapa-banner">🗺️<span class="mapa-badge">QGIS</span></div>
+      <div class="mapa-banner">🗺️<span class="mapa-badge">QGIS / SIG</span></div>
       <div class="mapa-body">
-        <div class="mapa-tipo">Licenciamento Ambiental · Cartografia Técnica</div>
-        <div class="mapa-titulo">Mapas Demonstrativos — Licenciamento</div>
-        <div class="mapa-desc">Coleção de mapas temáticos e operacionais com padrão técnico de licenciamento ambiental: localização, zoneamento, enquadramento hidrológico e áreas de influência direta e indireta.</div>
-        <div class="ptechs"><span class="pt">QGIS</span><span class="pt">AutoCAD</span><span class="pt">GeoJSON</span><span class="pt">LP/LI/LO</span><span class="pt">IBAMA</span></div>
+        <div class="mapa-tipo">Licenciamento &amp; Zoneamento</div>
+        <div class="mapa-titulo">Cartografia Temática e Áreas de Influência</div>
+        <div class="mapa-desc">Elaboração de mapas temáticos e operacionais em QGIS e AutoCAD para apoio a processos de licenciamento ambiental, restrições locacionais e diagnóstico territorial.</div>
         <div class="mapa-links">
-          <a href="https://github.com/marcosengdados/mapas_demonstrativos" class="pl pl-gh" target="_blank">🐙 Repositório</a>
-          <a href="#" class="pl pl-view pl-dis">🗺️ Viewer em breve</a>
+          <a href="https://github.com/marcosengdados" class="pl pl-gh" target="_blank" rel="noopener">🐙 Repositórios</a>
+          <a href="#contato" class="pl pl-view">📩 Solicitar amostra</a>
         </div>
       </div>
     </div>
     <div class="mapa-card">
-      <div class="mapa-banner">🌊<span class="mapa-badge">HEC-RAS</span></div>
+      <div class="mapa-banner">🌊<span class="mapa-badge">Hidrologia</span></div>
       <div class="mapa-body">
-        <div class="mapa-tipo">Modelagem Hidrológica · Recursos Hídricos</div>
-        <div class="mapa-titulo">Mapas Hidrológicos e de Qualidade da Água</div>
-        <div class="mapa-desc">Mapas de zoneamento hidrológico, áreas de contribuição e corpos receptores integrados com modelagem HEC-RAS/HMS para disponibilidade hídrica e autodepuração.</div>
-        <div class="ptechs"><span class="pt">QGIS</span><span class="pt">HEC-RAS</span><span class="pt">HEC-HMS</span><span class="pt">CONAMA 357</span></div>
+        <div class="mapa-tipo">Recursos Hídricos &amp; Bacias</div>
+        <div class="mapa-titulo">Delimitação de Bacias e Enquadramento</div>
+        <div class="mapa-desc">Integração de dados espaciais com modelagem hidrológica (HEC-RAS / HEC-HMS) e parâmetros de qualidade da água para suporte a estudos ambientais e conformidade legal.</div>
         <div class="mapa-links">
-          <a href="https://github.com/marcosengdados/mapas_demonstrativos" class="pl pl-gh" target="_blank">🐙 Repositório</a>
-          <a href="#" class="pl pl-view pl-dis">🗺️ MapTiler em breve</a>
+          <a href="https://github.com/marcosengdados/Projeto-autodepura-o-hidrica" class="pl pl-gh" target="_blank" rel="noopener">🐙 GitHub</a>
+          <a href="#contato" class="pl pl-view">📩 Solicitar amostra</a>
         </div>
       </div>
     </div>
   </div>
   <div class="mapa-info reveal">
-    <strong>📌 Publicação interativa em andamento:</strong> Os mapas QGIS estão sendo publicados via MapTiler Cloud para visualização interativa no navegador. As camadas públicas estarão disponíveis em breve via iframe nesta seção. Dados sensíveis de licenciamento permanecem em repositório privado.
+    <strong>Portfólio Geoespacial:</strong> Produção de mais de 10 layouts cartográficos e análises espaciais em QGIS, integrando camadas vetoriais, dados tabulares e automação em Python para suporte técnico a licenciamento, GAC e gestão ambiental.
   </div>
 </section>
 
@@ -527,68 +526,67 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
   </div>
   <div class="exp-grid reveal">
     <div class="exp-years">
-      <button class="eyb active" onclick="showExp(0)">2026 —</button>
-      <button class="eyb" onclick="showExp(1)">2025 —</button>
-      <button class="eyb" onclick="showExp(2)">2024 —</button>
-      <button class="eyb" onclick="showExp(3)">2023 —</button>
-      <button class="eyb" onclick="showExp(4)">2022 —</button>
+      <button class="eyb active" data-exp="ambsolution">2026 · Atual</button>
+      <button class="eyb" data-exp="prover">2026 · Prover</button>
+      <button class="eyb" data-exp="ecocriar">2024–2025 · Ecocriar</button>
+      <button class="eyb" data-exp="ifba-ladeia">2023–2025 · IFBA/Ladeia</button>
+      <button class="eyb" data-exp="cedasb">2022 · CEDASB</button>
     </div>
     <div class="exp-detail">
-      <div class="exp-pane active" id="exp-0">
+
+      <div class="exp-pane active" id="exp-ambsolution">
+        <div class="exp-cargo">Engenheiro Ambiental</div>
+        <div class="exp-empresa">Ambsolution Engenharia Ambiental · São Paulo, ABC e Região Metropolitana (SP)</div>
+        <ul class="exp-bullets">
+          <li>Condução e acompanhamento de processos de licenciamento ambiental (LP, LI, LO, CADRI) e análise técnica de condicionantes, com vistorias em campo distribuídas entre São Paulo, Grande ABC e Região Metropolitana.</li>
+          <li>Apoio técnico e documental em Gerenciamento de Áreas Contaminadas (GAC), auditoria de conformidade e implantação/revisão de PGRS, com controle de MTR, CDF e DMR.</li>
+          <li>Interface com órgãos ambientais, clientes e destinadoras — incluindo atividades operacionais voltadas a conhecer plantas de pirólise e coprocessamento — e automação/análise de dados em Python e Power BI.</li>
+        </ul>
+        <div class="etags"><span class="etag">Licenciamento</span><span class="etag">Condicionantes</span><span class="etag">GAC</span><span class="etag">Vistorias SP/ABC/RMSP</span><span class="etag">PGRS / MTR / CDF</span><span class="etag">Power BI &amp; Python</span></div>
+      </div>
+
+      <div class="exp-pane" id="exp-prover">
         <div class="exp-cargo">Engenheiro Ambiental Jr</div>
-        <div class="exp-empresa">Prover Engenharia – Licenciamento de Mineração, Obras e Gestão de Resíduos · Jan/2026 – Atual · São Paulo – SP (Híbrido)</div>
+        <div class="exp-empresa">Prover Engenharia · São Paulo - SP</div>
         <ul class="exp-bullets">
-          <li>Planejamento e acompanhamento de processos de licenciamento ambiental (LP, LI, LO) para empreendimentos de mineração, indústria, postos de combustível e obras</li>
-          <li>Apoio à regularização ambiental de empreendimentos rurais, incluindo levantamento de documentação e adequação aos requisitos legais</li>
-          <li>Gestão e emissão de MTRs e CDFs, com controle de destinação de resíduos e conformidade junto aos órgãos ambientais</li>
-          <li>Participação no planejamento e dimensionamento de ETE e ETA como parte da instrução técnica de processos de licenciamento</li>
-          <li>Desenvolvimento de automação em Python para monitoramento de condicionantes e prazos regulatórios, com varredura automatizada e geração de relatórios técnicos</li>
-          <li>Elaboração de mapas e análises espaciais em QGIS para apoio a decisões técnicas de licenciamento e conformidade regulatória</li>
+          <li>Planejamento e acompanhamento de licenciamento ambiental (LP, LI, LO) para mineração, indústria, postos de combustível e obras, além de apoio à regularização ambiental rural.</li>
+          <li>Gestão e emissão de MTRs e CDFs, participação no dimensionamento de ETE e ETA para instrução técnica e mapas/análises espaciais em QGIS.</li>
+          <li>Automação em Python para monitoramento de condicionantes e prazos regulatórios e interface técnica com clientes, órgãos públicos e fornecedores.</li>
         </ul>
-        <div class="etags"><span class="etag">Licenciamento Mineração</span><span class="etag">LP/LI/LO</span><span class="etag">MTR/CDF</span><span class="etag">Python</span><span class="etag">QGIS</span><span class="etag">ETE/ETA</span></div>
+        <div class="etags"><span class="etag">LP/LI/LO</span><span class="etag">Mineração &amp; Indústria</span><span class="etag">ETE / ETA</span><span class="etag">QGIS</span><span class="etag">Python</span></div>
       </div>
-      <div class="exp-pane" id="exp-1">
+
+      <div class="exp-pane" id="exp-ecocriar">
         <div class="exp-cargo">Auxiliar de Engenharia Ambiental (Estágio)</div>
-        <div class="exp-empresa">Ecocriar Engenharia – Consultoria Ambiental · Nov/2024 – Ago/2025 (10 meses) · Teresina – PI e Maranhão (Remoto)</div>
+        <div class="exp-empresa">Ecocriar Engenharia · Atuação no PI e MA (Remoto)</div>
         <ul class="exp-bullets">
-          <li>Gestão e emissão de documentos ambientais (MTRs, condicionantes de licenças e autorizações) para empreendimentos no Piauí e Maranhão, junto ao IBAMA e SEI</li>
-          <li>Elaboração de PGRSS e PGRCC com base em diagnóstico técnico e normativas federais, incluindo resíduos perigosos</li>
-          <li>Desenvolveu 5 ferramentas Python (web scraping + alertas por e-mail + Cloudflare Tunnel) para rastreamento automático de processos no SEI</li>
-          <li>Mais de 10 mapas temáticos e operacionais no QGIS, AutoCAD e Photoshop com padrão técnico de licenciamento (LP, LI, LO)</li>
-          <li>Modelagem hidrológica com HEC-RAS, HEC-HMS e Streeter-Phelps (CONAMA 357/2005)</li>
+          <li>Gestão e emissão de documentos ambientais (MTRs, condicionantes e autorizações) conforme exigências do IBAMA e SEI, além de elaboração de PGRSS e PGRCC.</li>
+          <li>Desenvolvimento de 5 ferramentas de automação em Python (web scraping, alertas por e-mail e Cloudflare Tunnel) para rastrear processos no SEI.</li>
+          <li>Mais de 10 mapas temáticos e operacionais (QGIS, AutoCAD, Photoshop), modelagem hidrológica (HEC-RAS, HEC-HMS e Streeter-Phelps — CONAMA 357/2005) e controle de KPIs.</li>
         </ul>
-        <div class="etags"><span class="etag">Python</span><span class="etag">QGIS</span><span class="etag">HEC-RAS</span><span class="etag">IBAMA/SEI</span><span class="etag">PGRSS</span><span class="etag">LP/LI/LO</span><span class="etag">Selenium</span></div>
+        <div class="etags"><span class="etag">IBAMA &amp; SEI</span><span class="etag">PGRSS &amp; PGRCC</span><span class="etag">5 Automações Python</span><span class="etag">HEC-RAS / HMS</span><span class="etag">QGIS</span></div>
       </div>
-      <div class="exp-pane" id="exp-2">
-        <div class="exp-cargo">Pesquisador — Projeto de Extensão</div>
-        <div class="exp-empresa">IFBA – Instituto Federal da Bahia · Set/2024 – Abr/2025 · Vitória da Conquista – BA</div>
+
+      <div class="exp-pane" id="exp-ifba-ladeia">
+        <div class="exp-cargo">Pesquisador (Extensão/TCC) &amp; Estagiário em Resíduos</div>
+        <div class="exp-empresa">IFBA &amp; Grupo Ladeia · Vitória da Conquista - BA</div>
         <ul class="exp-bullets">
-          <li>Avaliação quantitativa de impactos ambientais do uso de RCD em concreto, seguindo ABNT/NBR</li>
-          <li>Automação de coleta e análise de dados laboratoriais com Python garantindo reprodutibilidade técnica</li>
-          <li>Geração de relatórios estruturados para práticas de economia circular</li>
+          <li>Projeto de extensão e TCC de 18 meses investigando brita reciclada em concreto não estrutural (método ACI), estudos de mercado e aplicação comunitária registrada em ENATs Brasil.</li>
+          <li>P&amp;D com RCD e RSS, ensaios conforme ABNT NBR, automação em Python da coleta e análise de dados laboratoriais e relatórios/KPIs em Excel.</li>
         </ul>
-        <div class="etags"><span class="etag">Python</span><span class="etag">ABNT/NBR</span><span class="etag">RCD/RCC</span><span class="etag">Método ACI</span><span class="etag">Economia Circular</span></div>
+        <div class="etags"><span class="etag">TCC &amp; Extensão</span><span class="etag">Brita Reciclada</span><span class="etag">Método ACI</span><span class="etag">ENATs Brasil</span><span class="etag">Python &amp; Excel</span></div>
       </div>
-      <div class="exp-pane" id="exp-3">
-        <div class="exp-cargo">Estagiário — Gerenciamento e Tratamento de Resíduos</div>
-        <div class="exp-empresa">Grupo Ladeia · Jan/2023 – Mar/2024 · Vitória da Conquista – BA (Híbrido)</div>
+
+      <div class="exp-pane" id="exp-cedasb">
+        <div class="exp-cargo">Estágio em Assistência Técnica e Extensão Rural</div>
+        <div class="exp-empresa">CEDASB · Vitória da Conquista - BA</div>
         <ul class="exp-bullets">
-          <li>P&D de produtos recicláveis (RCC e RSS), testes de resistência de concreto não-estrutural reciclado</li>
-          <li>Elaboração de relatórios técnicos e controle de indicadores com Excel para decisões de planejamento</li>
-          <li>Controle de estoque, recebimento de resíduos e prospecção de fornecedores</li>
+          <li>Monitoramento em campo de parâmetros hídricos (qualidade, temperatura, oxigênio dissolvido) e de solo em 3 municípios.</li>
+          <li>Elaboração de relatórios técnicos de apoio à decisão e atuação socioambiental junto a comunidades rurais.</li>
         </ul>
-        <div class="etags"><span class="etag">Excel Avançado</span><span class="etag">PGRSS</span><span class="etag">MTR</span><span class="etag">ABNT/NBR</span><span class="etag">Resíduos Sólidos</span></div>
+        <div class="etags"><span class="etag">Monitoramento Hídrico</span><span class="etag">Solo</span><span class="etag">Relatórios Técnicos</span><span class="etag">Extensão Rural</span></div>
       </div>
-      <div class="exp-pane" id="exp-4">
-        <div class="exp-cargo">Estagiário — Assistência Técnica e Extensão Rural</div>
-        <div class="exp-empresa">CEDASB · Jan/2022 – Set/2022 · Vitória da Conquista – BA</div>
-        <ul class="exp-bullets">
-          <li>Monitoramento de parâmetros hídricos (qualidade, temperatura, oxigênio dissolvido) em 3 municípios</li>
-          <li>Geração de relatórios técnicos de apoio à decisão para assessoria ambiental e agropecuária</li>
-          <li>Participação em capacitações técnicas e processos de licenciamento</li>
-        </ul>
-        <div class="etags"><span class="etag">Monitoramento Hídrico</span><span class="etag">Campo</span><span class="etag">Licenciamento</span><span class="etag">Relatórios Técnicos</span></div>
-      </div>
+
     </div>
   </div>
 </section>
@@ -596,208 +594,142 @@ footer{padding:1.8rem 3.5rem;border-top:1px solid var(--border);display:flex;jus
 <!-- CERTIFICAÇÕES -->
 <section id="certificacoes">
   <div class="reveal">
-    <div class="sec-label">Formação</div>
-    <h2 class="sec-title">Certificações &<br><em>qualificações.</em></h2>
+    <div class="sec-label">Formação &amp; Qualificações</div>
+    <h2 class="sec-title">Graduação, pós &amp;<br><em>certificações.</em></h2>
   </div>
   <div class="certs-grid reveal">
-    <div class="cert-card"><div class="cert-ico">🎓</div><div><div class="cert-nome">Bacharelado em Engenharia Ambiental</div><div class="cert-org">IFBA – Campus Vitória da Conquista · 2025</div></div></div>
-    <div class="cert-card"><div class="cert-ico">📊</div><div><div class="cert-nome">Analista de Dados Profissional</div><div class="cert-org">EBAC · Python, SQL, Power BI, Estatística · 2025</div></div></div>
-    <div class="cert-card"><div class="cert-ico">🗺️</div><div><div class="cert-nome">Mapeamento e Processamento com QGIS</div><div class="cert-org">Curso especializado · 2024</div></div></div>
-    <div class="cert-card"><div class="cert-ico">🌊</div><div><div class="cert-nome">HEC-RAS / HEC-HMS — Modelagem Hidrológica</div><div class="cert-org">Aplicação prática em consultoria · 2025</div></div></div>
-    <div class="cert-card"><div class="cert-ico">📈</div><div><div class="cert-nome">Microsoft Power BI para BI e Data Science</div><div class="cert-org">Data Science Academy · 72h</div></div></div>
-    <div class="cert-card"><div class="cert-ico">☁️</div><div><div class="cert-nome">PySpark e AWS S3 — Big Data em Nuvem</div><div class="cert-org">2024</div></div></div>
-    <div class="cert-card"><div class="cert-ico">🌿</div><div><div class="cert-nome">GHG Protocol e Mercado Ambiental</div><div class="cert-org">CONEAS · 10h</div></div></div>
-    <div class="cert-card"><div class="cert-ico">🤖</div><div><div class="cert-nome">Automação com Python e Selenium</div><div class="cert-org">Ecocriar Engenharia · 2025</div></div></div>
-    <div class="cert-card"><div class="cert-ico">🛰️</div><div><div class="cert-nome">Posicionamento via Satélite (GPS/GNSS)</div><div class="cert-org">IFBA · 60h</div></div></div>
-    <div class="cert-card"><div class="cert-ico">🌎</div><div><div class="cert-nome">ISO 14001 — Sistema de Gestão Ambiental</div><div class="cert-org">Edutin Academy · 2026</div></div></div>
-    <div class="cert-card"><div class="cert-ico">✅</div><div><div class="cert-nome">ISO 9001 — Sistema de Gestão da Qualidade</div><div class="cert-org">Edutin Academy · 2026</div></div></div>
-    <div class="cert-card"><div class="cert-ico">🦺</div><div><div class="cert-nome">Segurança do Trabalho</div><div class="cert-org">Edutin Academy · 2026</div></div></div>
-    <div class="cert-card"><div class="cert-ico">💡</div><div><div class="cert-nome">Business Intelligence (BI)</div><div class="cert-org">FIAP · 2026</div></div></div>
-    <div class="cert-card"><div class="cert-ico">🌱</div><div><div class="cert-nome">ESG — Por que é importante para o seu negócio</div><div class="cert-org">2024</div></div></div>
+    <div class="cert-card"><div class="cert-ico">🎓</div><div><div class="cert-nome">Bacharelado em Engenharia Ambiental e Sanitária</div><div class="cert-org">IFBA · Concluído em 2025</div></div></div>
+    <div class="cert-card"><div class="cert-ico">🦺</div><div><div class="cert-nome">Pós-Graduação em Engenharia de Segurança do Trabalho</div><div class="cert-org">Faculdade Descomplica · 2026–2027</div></div></div>
+    <div class="cert-card"><div class="cert-ico">📊</div><div><div class="cert-nome">Analista de Dados: Python, SQL, Power BI e Estatística</div><div class="cert-org">EBAC · 2024 &amp; BI FIAP · 2026</div></div></div>
+    <div class="cert-card"><div class="cert-ico">🌿</div><div><div class="cert-nome">ISO 14001, ISO 9001 e Segurança do Trabalho</div><div class="cert-org">Edutin Academy · 2026</div></div></div>
+    <div class="cert-card"><div class="cert-ico">🌍</div><div><div class="cert-nome">Cálculo de Emissões de GEE (GHG Protocol) &amp; ESG</div><div class="cert-org">CONEAS · 2024</div></div></div>
+    <div class="cert-card"><div class="cert-ico">🗺️</div><div><div class="cert-nome">HEC-RAS / HEC-HMS &amp; Mapeamento QGIS</div><div class="cert-org">Consultoria Hídrica &amp; SIG · 2024–2025</div></div></div>
   </div>
 </section>
 
 <!-- CONTATO -->
 <section id="contato">
   <div class="reveal">
-    <div class="sec-label">Vamos conversar</div>
-    <div class="contato-mega">Vamos<br>trabalhar<br><em>juntos?</em></div>
-    <p class="contato-sub">Aberto a oportunidades em Análise de Dados Ambientais · Geoprocessamento · Automação · BI · ESG · Licenciamento Ambiental</p>
+    <div class="sec-label" style="justify-content:center;">Vamos conversar</div>
+    <h2 class="contato-mega">Pronto para o<br>próximo <em>desafio.</em></h2>
+    <p class="contato-sub">Disponível para oportunidades em Engenharia Ambiental, Licenciamento, GAC, Gestão de Resíduos e Análise de Dados/BI em São Paulo e região.</p>
     <div class="contato-links">
       <a href="mailto:eng.limamarcos@gmail.com" class="cl">✉️ eng.limamarcos@gmail.com</a>
-      <a href="https://linkedin.com/in/marcosamb" class="cl" target="_blank">💼 LinkedIn</a>
-      <a href="https://github.com/marcosengdados" class="cl" target="_blank">🐙 GitHub</a>
-      <a href="https://wa.me/5511947285673" class="cl" target="_blank">💬 WhatsApp</a>
+      <a href="https://www.linkedin.com/in/marcosamb" class="cl" target="_blank" rel="noopener">💼 LinkedIn</a>
+      <a href="https://github.com/marcosengdados" class="cl" target="_blank" rel="noopener">🐙 GitHub</a>
+      <a href="https://marcosengdados.github.io" class="cl" target="_blank" rel="noopener">🌐 Portfólio Web</a>
     </div>
   </div>
 </section>
 
+<!-- FOOTER -->
 <footer>
-  <div class="footer-copy">© 2025 Marcos Vinicius Lima · Engenheiro Ambiental & Data Analytics · CREA Ativo</div>
-  <div class="footer-badge"><span class="fdot"></span>Disponível para projetos</div>
+  <div class="footer-copy">© 2026 Marcos Vinicius Lima · Engenheiro Ambiental · CREA-SP 5071911196</div>
+  <div class="footer-badge"><span class="fdot"></span>Disponível para novos projetos · São Paulo - SP</div>
 </footer>
 
 <script>
-(function(){
-  // ── CURSOR ──
-  var cur=document.getElementById('cursor'),
-      cring=document.getElementById('cursor-ring'),
-      mx=0,my=0,rx=0,ry=0;
-  document.addEventListener('mousemove',function(e){
-    mx=e.clientX; my=e.clientY;
-    cur.style.left=mx+'px'; cur.style.top=my+'px';
+// CURSOR
+const cursor = document.getElementById('cursor');
+const ring = document.getElementById('cursor-ring');
+let mx = 0, my = 0, rx = 0, ry = 0;
+window.addEventListener('mousemove', e => {
+  mx = e.clientX; my = e.clientY;
+  cursor.style.left = mx + 'px';
+  cursor.style.top = my + 'px';
+});
+function animRing(){
+  rx += (mx - rx) * .16;
+  ry += (my - ry) * .16;
+  ring.style.left = rx + 'px';
+  ring.style.top = ry + 'px';
+  requestAnimationFrame(animRing);
+}
+animRing();
+
+// SCROLL BAR & BACK TO TOP & ACTIVE NAV
+const scrollBar = document.getElementById('scroll-bar');
+const backTop = document.getElementById('back-top');
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+window.addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = h > 0 ? (window.scrollY / h) * 100 : 0;
+  scrollBar.style.width = pct + '%';
+  backTop.classList.toggle('show', window.scrollY > 500);
+
+  let current = '';
+  sections.forEach(sec => {
+    if (window.scrollY >= sec.offsetTop - 180) current = sec.id;
   });
-  (function animR(){
-    rx+=(mx-rx)*0.12; ry+=(my-ry)*0.12;
-    cring.style.left=rx+'px'; cring.style.top=ry+'px';
-    requestAnimationFrame(animR);
-  })();
-  document.querySelectorAll('a,button').forEach(function(el){
-    el.addEventListener('mouseenter',function(){cur.style.width='20px';cur.style.height='20px';cring.style.width='52px';cring.style.height='52px';});
-    el.addEventListener('mouseleave',function(){cur.style.width='12px';cur.style.height='12px';cring.style.width='36px';cring.style.height='36px';});
+  navLinks.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
   });
+});
 
-  // ── CANVAS PARTICLES ──
-  var canvas=document.getElementById('bg-canvas'),
-      ctx=canvas.getContext('2d'),W,H;
-  function resize(){W=canvas.width=window.innerWidth;H=canvas.height=window.innerHeight;}
-  resize(); window.addEventListener('resize',resize);
-  var pts=[];
-  for(var i=0;i<70;i++){
-    pts.push({
-      x:Math.random()*window.innerWidth,
-      y:Math.random()*window.innerHeight,
-      vx:(Math.random()-.5)*0.15,
-      vy:(Math.random()-.5)*0.15,
-      r:Math.random()*1.3+0.3,
-      a:Math.random()*0.35+0.08
-    });
-  }
-  function loop(){
-    ctx.clearRect(0,0,W,H);
-    for(var i=0;i<pts.length;i++){
-      var p=pts[i];
-      p.x+=p.vx; p.y+=p.vy;
-      if(p.x<0||p.x>W)p.vx*=-1;
-      if(p.y<0||p.y>H)p.vy*=-1;
-      ctx.beginPath();
-      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
-      ctx.fillStyle='rgba(34,201,122,'+p.a+')';
-      ctx.fill();
-    }
-    for(var i=0;i<pts.length;i++){
-      for(var j=i+1;j<pts.length;j++){
-        var dx=pts[i].x-pts[j].x, dy=pts[i].y-pts[j].y,
-            d=Math.sqrt(dx*dx+dy*dy);
-        if(d<120){
-          ctx.beginPath();
-          ctx.moveTo(pts[i].x,pts[i].y);
-          ctx.lineTo(pts[j].x,pts[j].y);
-          ctx.strokeStyle='rgba(34,201,122,'+((1-d/120)*0.06)+')';
-          ctx.lineWidth=0.5;
-          ctx.stroke();
-        }
-      }
-    }
-    requestAnimationFrame(loop);
-  }
-  loop();
-
-  // ── SCROLL REVEAL ──
-  var obs=new IntersectionObserver(function(entries){
-    entries.forEach(function(e,i){
-      if(e.isIntersecting){
-        e.target.style.transitionDelay=(i*0.06)+'s';
-        e.target.classList.add('visible');
-      }
-    });
-  },{threshold:0.08});
-  document.querySelectorAll('.reveal').forEach(function(r){obs.observe(r);});
-
-  // ── SCROLL PROGRESS + BACK TO TOP + NAV ATIVA ──
-  var scrollBar=document.getElementById('scroll-bar'),
-      backTop=document.getElementById('back-top'),
-      navLinks=document.querySelectorAll('.nav-links a'),
-      sections=document.querySelectorAll('section[id]');
-  window.addEventListener('scroll',function(){
-    var scrolled=window.scrollY,
-        total=document.body.scrollHeight-window.innerHeight;
-    if(scrollBar && total>0) scrollBar.style.width=(scrolled/total*100)+'%';
-    if(backTop) backTop.classList.toggle('show', scrolled>500);
-    var current='';
-    sections.forEach(function(s){
-      if(window.scrollY >= s.offsetTop-140) current=s.id;
-    });
-    navLinks.forEach(function(a){
-      a.classList.toggle('active', a.getAttribute('href')==='#'+current);
-    });
-  },{passive:true});
-
-  // ── KPI COUNTERS ──
-  function animCount(el, target, duration){
-    duration = duration || 1600;
-    var start=null, from=0;
-    function step(ts){
-      if(!start) start=ts;
-      var elapsed=ts-start,
-          progress=Math.min(elapsed/duration,1),
-          ease=1-Math.pow(1-progress,4),
-          value=Math.round(from+(target-from)*ease);
-      el.textContent=value;
-      if(progress<1) requestAnimationFrame(step);
-      else el.textContent=target;
-    }
-    requestAnimationFrame(step);
-  }
-  var countersRan=false;
-  var kpiSection=document.querySelector('.hero-kpis');
-  if(kpiSection){
-    new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting && !countersRan){
-          countersRan=true;
-          document.querySelectorAll('.kpi-num[data-target]').forEach(function(el){
-            var raw=el.getAttribute('data-target'),
-                target=parseInt(raw, 10);
-            if(!isNaN(target)) animCount(el, target, 1600);
-          });
-        }
+// REVEAL ON SCROLL + SKILL RINGS
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      entry.target.querySelectorAll('.ring-fill').forEach(circle => {
+        const pct = parseFloat(circle.dataset.pct || 0);
+        const circ = 2 * Math.PI * 38; // ~238.76
+        circle.style.strokeDashoffset = circ - (circ * pct) / 100;
       });
-    },{threshold:0.4}).observe(kpiSection);
-  }
+    }
+  });
+}, { threshold: 0.12 });
 
-  // ── RING ANIMATIONS ──
-  var ringsRan=false;
-  var habilSection=document.getElementById('habilidades');
-  if(habilSection){
-    new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting && !ringsRan){
-          ringsRan=true;
-          document.querySelectorAll('.ring-fill[data-pct]').forEach(function(r,i){
-            var raw=r.getAttribute('data-pct'),
-                pct=parseInt(raw,10);
-            if(isNaN(pct)) return;
-            var circumference=238.8,
-                offset=circumference*(1-pct/100);
-            setTimeout(function(){ r.style.strokeDashoffset=offset; }, 200+i*90);
-          });
-        }
-      });
-    },{threshold:0.2}).observe(habilSection);
-  }
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-  // ── EXP TABS ──
-  window.showExp=function(idx){
-    document.querySelectorAll('.exp-pane').forEach(function(p,i){
-      p.classList.toggle('active', i===idx);
-    });
-    document.querySelectorAll('.eyb').forEach(function(b,i){
-      b.classList.toggle('active', i===idx);
-    });
-  };
+// EXPERIENCE TABS
+const buttons = document.querySelectorAll('.eyb');
+const panes = document.querySelectorAll('.exp-pane');
+buttons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    buttons.forEach(b => b.classList.remove('active'));
+    panes.forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    const target = document.getElementById('exp-' + btn.dataset.exp);
+    if (target) target.classList.add('active');
+  });
+});
 
-})();
+// SUBTLE PARTICLE BACKGROUND
+const canvas = document.getElementById('bg-canvas');
+const ctx = canvas.getContext('2d');
+let pts = [];
+function resize(){
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  pts = Array.from({length: 36}, () => ({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    vx: (Math.random() - .5) * .25,
+    vy: (Math.random() - .5) * .25,
+    r: Math.random() * 1.4 + .5
+  }));
+}
+window.addEventListener('resize', resize);
+resize();
+function drawBg(){
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = 'rgba(34,201,122,.22)';
+  pts.forEach(p => {
+    p.x += p.vx; p.y += p.vy;
+    if (p.x < 0) p.x = canvas.width;
+    if (p.x > canvas.width) p.x = 0;
+    if (p.y < 0) p.y = canvas.height;
+    if (p.y > canvas.height) p.y = 0;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+    ctx.fill();
+  });
+  requestAnimationFrame(drawBg);
+}
+drawBg();
 </script>
 </body>
 </html>
